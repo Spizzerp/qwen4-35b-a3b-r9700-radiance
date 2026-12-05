@@ -1,0 +1,1495 @@
+[
+ {
+  "kind": "code",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write a base64 encoder and decoder written by hand in PHP, with tests."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": null
+ },
+ {
+  "kind": "code",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Implement a base64 encoder and decoder written by hand in C. Include comments and a short usage example."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": null
+ },
+ {
+  "kind": "code",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write idiomatic Go code for a config loader that merges defaults, a file and environment variables, with types where the language has them, and a test file."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": null
+ },
+ {
+  "kind": "code",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write a config loader that merges defaults, a file and environment variables in Ruby, with tests."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "low"
+  },
+  "tools": null
+ },
+ {
+  "kind": "code",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Implement a function that formats byte counts as human-readable sizes in Java. Include comments and a short usage example."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": null
+ },
+ {
+  "kind": "code",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Implement a function that formats byte counts as human-readable sizes in Go. Include comments and a short usage example."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": null
+ },
+ {
+  "kind": "code",
+  "messages": [
+   {
+    "role": "user",
+    "content": "In Python, write a least-squares line fit with slope, intercept and r squared. Handle errors properly and add a few unit tests."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": null
+ },
+ {
+  "kind": "code",
+  "messages": [
+   {
+    "role": "user",
+    "content": "In JavaScript, write a least-squares line fit with slope, intercept and r squared. Handle errors properly and add a few unit tests."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "low"
+  },
+  "tools": null
+ },
+ {
+  "kind": "code",
+  "messages": [
+   {
+    "role": "user",
+    "content": "In Python, write a state machine for a traffic light with timed transitions. Handle errors properly and add a few unit tests."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": null
+ },
+ {
+  "kind": "code",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write idiomatic C code for a state machine for a traffic light with timed transitions, with types where the language has them, and a test file."
+   }
+  ],
+  "kwargs": {},
+  "tools": null
+ },
+ {
+  "kind": "code",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write a shopping cart with line items, discounts and tax in TypeScript, with tests."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": null
+ },
+ {
+  "kind": "code",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write idiomatic Ruby code for a shopping cart with line items, discounts and tax, with types where the language has them, and a test file."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "low"
+  },
+  "tools": null
+ },
+ {
+  "kind": "code",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write idiomatic Go code for a memoization helper with a maximum size, with types where the language has them, and a test file."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": null
+ },
+ {
+  "kind": "code",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write idiomatic Swift code for a memoization helper with a maximum size, with types where the language has them, and a test file."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": null
+ },
+ {
+  "kind": "code",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Implement a topological sort of a dependency graph with cycle detection in Go. Include comments and a short usage example."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": null
+ },
+ {
+  "kind": "code",
+  "messages": [
+   {
+    "role": "user",
+    "content": "In C#, write a topological sort of a dependency graph with cycle detection. Handle errors properly and add a few unit tests."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "low"
+  },
+  "tools": null
+ },
+ {
+  "kind": "code",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write a command-line tool that counts words, lines and bytes in files in PHP, with tests."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": null
+ },
+ {
+  "kind": "code",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write a command-line tool that counts words, lines and bytes in files in Rust, with tests."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": null
+ },
+ {
+  "kind": "code",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write idiomatic TypeScript code for an LRU cache with get and put, with types where the language has them, and a test file."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": null
+ },
+ {
+  "kind": "code",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Implement an LRU cache with get and put in JavaScript. Include comments and a short usage example."
+   }
+  ],
+  "kwargs": {},
+  "tools": null
+ },
+ {
+  "kind": "code",
+  "messages": [
+   {
+    "role": "user",
+    "content": "In Kotlin, write a date range iterator that skips weekends. Handle errors properly and add a few unit tests."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": null
+ },
+ {
+  "kind": "code",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write idiomatic JavaScript code for a date range iterator that skips weekends, with types where the language has them, and a test file."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": null
+ },
+ {
+  "kind": "code",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write a circular buffer with fixed capacity in Ruby, with tests."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": null
+ },
+ {
+  "kind": "code",
+  "messages": [
+   {
+    "role": "user",
+    "content": "In JavaScript, write a circular buffer with fixed capacity. Handle errors properly and add a few unit tests."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "low"
+  },
+  "tools": null
+ },
+ {
+  "kind": "code",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write a retry decorator or wrapper with jitter in Python, with tests."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": null
+ },
+ {
+  "kind": "code",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write a retry decorator or wrapper with jitter in Rust, with tests."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": null
+ },
+ {
+  "kind": "code",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Implement a function that validates email addresses and explains each rejection in C#. Include comments and a short usage example."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": null
+ },
+ {
+  "kind": "code",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write idiomatic TypeScript code for a function that validates email addresses and explains each rejection, with types where the language has them, and a test file."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "low"
+  },
+  "tools": null
+ },
+ {
+  "kind": "code",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Implement a tokenizer for arithmetic expressions and a recursive-descent evaluator in JavaScript. Include comments and a short usage example."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": null
+ },
+ {
+  "kind": "code",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write idiomatic Java code for a tokenizer for arithmetic expressions and a recursive-descent evaluator, with types where the language has them, and a test file."
+   }
+  ],
+  "kwargs": {},
+  "tools": null
+ },
+ {
+  "kind": "code",
+  "messages": [
+   {
+    "role": "user",
+    "content": "In Python, write a function that pretty-prints a nested dictionary or map as a tree. Handle errors properly and add a few unit tests."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": null
+ },
+ {
+  "kind": "code",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write idiomatic PHP code for a function that pretty-prints a nested dictionary or map as a tree, with types where the language has them, and a test file."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "low"
+  },
+  "tools": null
+ },
+ {
+  "kind": "code",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write idiomatic Bash code for a function that finds all anagram groups in a list of words, with types where the language has them, and a test file."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": null
+ },
+ {
+  "kind": "code",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Implement a function that finds all anagram groups in a list of words in Go. Include comments and a short usage example."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": null
+ },
+ {
+  "kind": "code",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Implement a function that converts Roman numerals to integers and back in C. Include comments and a short usage example."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": null
+ },
+ {
+  "kind": "code",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write idiomatic Kotlin code for a function that converts Roman numerals to integers and back, with types where the language has them, and a test file."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "low"
+  },
+  "tools": null
+ },
+ {
+  "kind": "code",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write a matrix class with addition, multiplication and transpose in Kotlin, with tests."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": null
+ },
+ {
+  "kind": "code",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write idiomatic Bash code for a matrix class with addition, multiplication and transpose, with types where the language has them, and a test file."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": null
+ },
+ {
+  "kind": "code",
+  "messages": [
+   {
+    "role": "user",
+    "content": "In PHP, write a rolling hash and a substring search built on it. Handle errors properly and add a few unit tests."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": null
+ },
+ {
+  "kind": "code",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write a rolling hash and a substring search built on it in Ruby, with tests."
+   }
+  ],
+  "kwargs": {},
+  "tools": null
+ },
+ {
+  "kind": "tool",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You are a coding agent working in the user's project directory. Do the work with the tools; write whole files with write_file. Do not ask questions."
+   },
+   {
+    "role": "user",
+    "content": "Create src/retry0.cpp containing a retry decorator or wrapper with jitter in C++, and a test file next to it. The project is otherwise empty and the toolchain is installed, so write the files now."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "write_file",
+     "description": "Create or overwrite a file with the given content.",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "path": {
+        "type": "string"
+       },
+       "content": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "path",
+       "content"
+      ]
+     }
+    }
+   }
+  ]
+ },
+ {
+  "kind": "tool",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You are a coding agent working in the user's project directory. Do the work with the tools; write whole files with write_file. Do not ask questions."
+   },
+   {
+    "role": "user",
+    "content": "Create src/shopping1.js containing a shopping cart with line items, discounts and tax in JavaScript, and a test file next to it. The project is otherwise empty and the toolchain is installed, so write the files now."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "write_file",
+     "description": "Create or overwrite a file with the given content.",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "path": {
+        "type": "string"
+       },
+       "content": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "path",
+       "content"
+      ]
+     }
+    }
+   }
+  ]
+ },
+ {
+  "kind": "tool",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You are a coding agent working in the user's project directory. Do the work with the tools; write whole files with write_file. Do not ask questions."
+   },
+   {
+    "role": "user",
+    "content": "Create src/tokenizer2.php containing a tokenizer for arithmetic expressions and a recursive-descent evaluator in PHP, and a test file next to it. The project is otherwise empty and the toolchain is installed, so write the files now."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "write_file",
+     "description": "Create or overwrite a file with the given content.",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "path": {
+        "type": "string"
+       },
+       "content": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "path",
+       "content"
+      ]
+     }
+    }
+   }
+  ]
+ },
+ {
+  "kind": "tool",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You are a coding agent working in the user's project directory. Do the work with the tools; write whole files with write_file. Do not ask questions."
+   },
+   {
+    "role": "user",
+    "content": "Create src/tokenizer3.sh containing a tokenizer for arithmetic expressions and a recursive-descent evaluator in Bash, and a test file next to it. The project is otherwise empty and the toolchain is installed, so write the files now."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "low"
+  },
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "write_file",
+     "description": "Create or overwrite a file with the given content.",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "path": {
+        "type": "string"
+       },
+       "content": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "path",
+       "content"
+      ]
+     }
+    }
+   }
+  ]
+ },
+ {
+  "kind": "tool",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You are a coding agent working in the user's project directory. Do the work with the tools; write whole files with write_file. Do not ask questions."
+   },
+   {
+    "role": "user",
+    "content": "Create src/topological4.js containing a topological sort of a dependency graph with cycle detection in JavaScript, and a test file next to it. The project is otherwise empty and the toolchain is installed, so write the files now."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "write_file",
+     "description": "Create or overwrite a file with the given content.",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "path": {
+        "type": "string"
+       },
+       "content": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "path",
+       "content"
+      ]
+     }
+    }
+   }
+  ]
+ },
+ {
+  "kind": "tool",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You are a coding agent working in the user's project directory. Do the work with the tools; write whole files with write_file. Do not ask questions."
+   },
+   {
+    "role": "user",
+    "content": "Create src/date5.py containing a date range iterator that skips weekends in Python, and a test file next to it. The project is otherwise empty and the toolchain is installed, so write the files now."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "write_file",
+     "description": "Create or overwrite a file with the given content.",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "path": {
+        "type": "string"
+       },
+       "content": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "path",
+       "content"
+      ]
+     }
+    }
+   }
+  ]
+ },
+ {
+  "kind": "tool",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You are a coding agent working in the user's project directory. Do the work with the tools; write whole files with write_file. Do not ask questions."
+   },
+   {
+    "role": "user",
+    "content": "Create src/function6.cs containing a function that converts Roman numerals to integers and back in C#, and a test file next to it. The project is otherwise empty and the toolchain is installed, so write the files now."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "write_file",
+     "description": "Create or overwrite a file with the given content.",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "path": {
+        "type": "string"
+       },
+       "content": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "path",
+       "content"
+      ]
+     }
+    }
+   }
+  ]
+ },
+ {
+  "kind": "tool",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You are a coding agent working in the user's project directory. Do the work with the tools; write whole files with write_file. Do not ask questions."
+   },
+   {
+    "role": "user",
+    "content": "Create src/command-line7.cpp containing a command-line tool that counts words, lines and bytes in files in C++, and a test file next to it. The project is otherwise empty and the toolchain is installed, so write the files now."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "low"
+  },
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "write_file",
+     "description": "Create or overwrite a file with the given content.",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "path": {
+        "type": "string"
+       },
+       "content": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "path",
+       "content"
+      ]
+     }
+    }
+   }
+  ]
+ },
+ {
+  "kind": "tool",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You are a coding agent working in the user's project directory. Do the work with the tools; write whole files with write_file. Do not ask questions."
+   },
+   {
+    "role": "user",
+    "content": "Create src/tokenizer8.cs containing a tokenizer for arithmetic expressions and a recursive-descent evaluator in C#, and a test file next to it. The project is otherwise empty and the toolchain is installed, so write the files now."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "write_file",
+     "description": "Create or overwrite a file with the given content.",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "path": {
+        "type": "string"
+       },
+       "content": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "path",
+       "content"
+      ]
+     }
+    }
+   }
+  ]
+ },
+ {
+  "kind": "tool",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You are a coding agent working in the user's project directory. Do the work with the tools; write whole files with write_file. Do not ask questions."
+   },
+   {
+    "role": "user",
+    "content": "Create src/function9.go containing a function that pretty-prints a nested dictionary or map as a tree in Go, and a test file next to it. The project is otherwise empty and the toolchain is installed, so write the files now."
+   }
+  ],
+  "kwargs": {},
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "write_file",
+     "description": "Create or overwrite a file with the given content.",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "path": {
+        "type": "string"
+       },
+       "content": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "path",
+       "content"
+      ]
+     }
+    }
+   }
+  ]
+ },
+ {
+  "kind": "tool",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You are a coding agent working in the user's project directory. Do the work with the tools; write whole files with write_file. Do not ask questions."
+   },
+   {
+    "role": "user",
+    "content": "Create src/rolling10.php containing a rolling hash and a substring search built on it in PHP, and a test file next to it. The project is otherwise empty and the toolchain is installed, so write the files now."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "write_file",
+     "description": "Create or overwrite a file with the given content.",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "path": {
+        "type": "string"
+       },
+       "content": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "path",
+       "content"
+      ]
+     }
+    }
+   }
+  ]
+ },
+ {
+  "kind": "tool",
+  "messages": [
+   {
+    "role": "system",
+    "content": "You are a coding agent working in the user's project directory. Do the work with the tools; write whole files with write_file. Do not ask questions."
+   },
+   {
+    "role": "user",
+    "content": "Create src/tokenizer11.cpp containing a tokenizer for arithmetic expressions and a recursive-descent evaluator in C++, and a test file next to it. The project is otherwise empty and the toolchain is installed, so write the files now."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "low"
+  },
+  "tools": [
+   {
+    "type": "function",
+    "function": {
+     "name": "write_file",
+     "description": "Create or overwrite a file with the given content.",
+     "parameters": {
+      "type": "object",
+      "properties": {
+       "path": {
+        "type": "string"
+       },
+       "content": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "path",
+       "content"
+      ]
+     }
+    }
+   }
+  ]
+ },
+ {
+  "kind": "edit",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Refactor this file: split long functions, remove duplication, keep the behaviour. Output only the file.\n\n```ruby\n# frozen_string_literal: true\n\n##\n# Gem::StubSpecification reads the stub: line from the gemspec.  This prevents\n# us having to eval the entire gemspec in order to find out certain\n# information.\n\nclass Gem::StubSpecification < Gem::BasicSpecification\n  # :nodoc:\n  PREFIX = \"# stub: \"\n\n  # :nodoc:\n  OPEN_MODE = \"r:UTF-8:-\"\n\n  class StubLine # :nodoc: all\n    attr_reader :name, :version, :platform, :require_paths, :extensions,\n                :full_name\n\n    NO_EXTENSIONS = [].freeze\n\n    # These are common require paths.\n    REQUIRE_PATHS = { # :nodoc:\n      \"lib\" => \"lib\",\n      \"test\" => \"test\",\n      \"ext\" => \"ext\",\n    }.freeze\n\n    # These are common require path lists.  This hash is used to optimize\n    # and consolidate require_path objects.  Most specs just specify \"lib\"\n    # in their require paths, so lets take advantage of that by pre-allocating\n    # a require path list for that case.\n    REQUIRE_PATH_LIST = { # :nodoc:\n      \"lib\" => [\"lib\"].freeze,\n    }.freeze\n\n    def initialize(data, extensions)\n      parts          = data[PREFIX.length..-1].split(\" \", 4)\n      @name          = -parts[0]\n      @version       = if Gem::Version.correct?(parts[1])\n        Gem::Version.new(parts[1])\n      else\n        Gem::Version.new(0)\n      end\n\n      @platform      = Gem::Platform.new parts[2]\n      @extensions    = extensions\n      @full_name     = if platform == Gem::Platform::RUBY\n        \"#{name}-#{version}\"\n      else\n        \"#{name}-#{version}-#{platform}\"\n      end\n\n      path_list = parts.last\n      @require_paths = REQUIRE_PATH_LIST[path_list] || path_list.split(\"\\0\").map! do |x|\n        REQUIRE_PATHS[x] || x\n      end\n    end\n  end\n\n  def self.default_gemspec_stub(filename, base_dir, gems_dir)\n    new filename, base_dir, gems_dir, true\n  end\n\n  def self.gemspec_stub(filename, base_dir, gems_dir)\n    new filename, base_dir, gems_dir, false\n  end\n\n  attr_reader :base_dir, :gems_dir\n\n  def initialize(filename, base_dir, gems_dir, default_gem)\n    super()\n\n    self.loaded_from = filename\n    @data            = nil\n    @name            = nil\n    @spec            = nil\n    @base_dir        = base_dir\n    @gems_dir        = gems_dir\n    @default_gem     = default_gem\n  end\n\n  ##\n  # True when this gem has been activated\n\n  def activated?\n    @activated ||= !loaded_spec.nil?\n  end\n\n  def default_gem?\n    @default_gem\n  end\n\n  def build_extensions # :nodoc:\n    return if default_gem?\n    return if extensions.empty?\n\n    to_spec.build_extensions\n  end\n\n  ##\n  # If the gemspec contains a stubline, returns a StubLine instance. Otherwise\n  # returns the full Gem::Specification.\n\n  def data\n    unless @data\n      begin\n        saved_lineno = $.\n\n        Gem.open_file loaded_from, OPEN_MODE do |file|\n          file.readline # discard encoding line\n```"
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": null
+ },
+ {
+  "kind": "edit",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Add logging of every important step to this file and keep everything else as it is. Output only the file.\n\n```python\nimport sys\n\n__all__ = [\n    \"warn\",\n    \"warn_explicit\",\n    \"showwarning\",\n    \"formatwarning\",\n    \"filterwarnings\",\n    \"simplefilter\",\n    \"resetwarnings\",\n    \"catch_warnings\",\n    \"deprecated\",\n]\n\nfrom _py_warnings import (\n    WarningMessage,\n    _DEPRECATED_MSG,\n    _OptionError,\n    _add_filter,\n    _deprecated,\n    _filters_mutated,\n    _filters_mutated_lock_held,\n    _filters_version,\n    _formatwarning_orig,\n    _formatwarnmsg,\n    _formatwarnmsg_impl,\n    _get_context,\n    _get_filters,\n    _getaction,\n    _getcategory,\n    _is_filename_to_skip,\n    _is_internal_filename,\n    _is_internal_frame,\n    _lock,\n    _new_context,\n    _next_external_frame,\n    _processoptions,\n    _set_context,\n    _set_module,\n    _setoption,\n    _setup_defaults,\n    _showwarning_orig,\n    _showwarnmsg,\n    _showwarnmsg_impl,\n    _use_context,\n    _warn_unawaited_coroutine,\n    _warnings_context,\n    catch_warnings,\n    defaultaction,\n    deprecated,\n    filters,\n    filterwarnings,\n    formatwarning,\n    onceregistry,\n    resetwarnings,\n    showwarning,\n    simplefilter,\n    warn,\n    warn_explicit,\n)\n\ntry:\n    # Try to use the C extension, this will replace some parts of the\n    # _py_warnings implementation imported above.\n    from _warnings import (\n        _acquire_lock,\n        _defaultaction as defaultaction,\n        _filters_mutated_lock_held,\n        _onceregistry as onceregistry,\n        _release_lock,\n        _warnings_context,\n        filters,\n        warn,\n        warn_explicit,\n    )\n\n    _warnings_defaults = True\n\n    class _Lock:\n        def __enter__(self):\n            _acquire_lock()\n            return self\n\n        def __exit__(self, *args):\n            _release_lock()\n\n    _lock = _Lock()\nexcept ImportError:\n    _warnings_defaults = False\n\n\n# Module initialization\n_set_module(sys.modules[__name__])\n_processoptions(sys.warnoptions)\nif not _warnings_defaults:\n    _setup_defaults()\n\ndel _warnings_defaults\ndel _setup_defaults\n\n```"
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": null
+ },
+ {
+  "kind": "edit",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Rewrite this whole file with better error handling and clearer variable names, keeping its behaviour. Output only the file.\n\n```bash\n#!/bin/bash\n\n# default devices\ndev_playback=\"default\"\ndev_capture=\"default\"\n\nbin=\"alsabat\"\ncommands=\"$bin -P $dev_playback -C $dev_capture\"\n\nfile_sin_mono=\"default_mono.wav\"\nfile_sin_dual=\"default_dual.wav\"\nlogdir=\"tmp\"\n\n# frequency range of signal\nmaxfreq=16547\nminfreq=17\n\n# sleep time and pause time\nsleep_time=5\npause_time=2\n\n# features passes vs. features all\nfeature_pass=0\nfeature_cnt=0\n\ninit_counter () {\n\tfeature_pass=0\n\tfeature_all=0\n}\n\nevaluate_result () {\n\tfeature_cnt=$((feature_cnt+1))\n\tif [ $1 -eq 0 ]; then\n\t\tfeature_pass=$((feature_pass+1))\n\t\techo \"pass\"\n\telse\n\t\techo \"fail\"\n\tfi\n}\n\nprint_result () {\n\techo \"[$feature_pass/$feature_cnt] features passes.\"\n}\n\nfeature_test () {\n\techo \"============================================\"\n\techo \"$feature_cnt: ALSA $2\"\n\techo \"-------------------------------------------\"\n\techo \"$commands $1 --log=$logdir/$feature_cnt.log\"\n\t$commands $1 --log=$logdir/$feature_cnt.log\n\tevaluate_result $?\n\techo \"$commands $1\" >> $logdir/$((feature_cnt-1)).log\n}\n\nfeature_test_power () {\n\techo \"============================================\"\n\techo \"$feature_cnt: ALSA $2\"\n\techo \"-------------------------------------------\"\n\techo \"$commands $1 --log=$logdir/$feature_cnt.log\"\n\n\t# run alsabat in the background\n\tnohup $commands $1 > $logdir/$feature_cnt.log 2>&1 &\n\tsleep $pause_time\n\tpid=`ps -aux |grep alsabat|head -1 |awk -F ' ' '{print $2}'`\n\n\t# stop the alsabat thread\n\tkill -STOP $pid > /dev/null\n\tsleep 4\n\n\t# do system S3\n\trtcwake -m mem -s $sleep_time\n\tsleep $pause_time\n\n\t# resume the alasbat thread to run\n\tkill -CONT $pid > /dev/null\n\n\t# wait for alsabat to complete the analysis\n\tsleep $pause_time\n\tcat $logdir/$feature_cnt.log |grep -i \"Return value is 0\" > /dev/null\n\tevaluate_result $?\n\techo \"$commands $1\" >> $logdir/$((feature_cnt-1)).log\n}\n\n# test items\nfeature_list_test () {\n\tinit_counter\n\n\tcommands=\"$bin\"\n\tfeature_test \"-c1 --saveplay $file_sin_mono\" \\\n\t\t\t\"generate mono wav file with default params\"\n\tfeature_test \"-c2 --saveplay $file_sin_dual\" \\\n\t\t\t\"generate dual wav file with default params\"\n\tsleep 5\n\tfeature_test \"-P $dev_playback\" \"single line mode, playback\"\n\tfeature_test \"-C $dev_capture --standalone\" \"single line mode, capture\"\n\n\tcommands=\"$bin -P $dev_playback -C $dev_capture\"\n\tfeature_test \"--file $file_sin_mono\" \"play mono wav file and detect\"\n\tfeature_test \"--file $file_sin_dual\" \"play dual wav file and detect\"\n\tfeature_test \"-c1\" \"configurable channel number: 1\"\n\tfeature_test \"-c2 -F $minfreq:$maxfreq\" \"configurable channel number: 2\"\n\tfeature_test \"-r44100\" \"configurable sample rate: 44100\"\n\tfeature_test \"-r48000\" \"configurable sample rate: 48000\"\n\tfeature_test \"-n10000\" \"configurable duration: in samples\"\n\tfeature_test \"-n2.5s\" \"configurable duration: in seconds\"\n\tfeature_test \"-f U8\" \"configurable data format: U8\"\n\tfeature_test \"-f S16_LE\" \"configurable data format: S16_LE\"\n\tfeature_test \"-f S24_3LE\" \"configurable data format: S24_3LE\"\n\tfeature_test \"-f S32_LE\" \"configurable data format: S32_LE\"\n\tfeature_test \"-f cd\" \"configurable data format: cd\"\n```"
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": null
+ },
+ {
+  "kind": "edit",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Rewrite this whole file with better error handling and clearer variable names, keeping its behaviour. Output only the file.\n\n```ruby\n# frozen_string_literal: true\n\nmodule SyntaxSuggest\n  # Scans up/down from the given block\n  #\n  # You can try out a change, stash it, or commit it to save for later\n  #\n  # Example:\n  #\n  #   scanner = ScanHistory.new(code_lines: code_lines, block: block)\n  #   scanner.scan(\n  #     up: ->(_, _, _) { true },\n  #     down: ->(_, _, _) { true }\n  #   )\n  #   scanner.changed? # => true\n  #   expect(scanner.lines).to eq(code_lines)\n  #\n  #   scanner.stash_changes\n  #\n  #   expect(scanner.lines).to_not eq(code_lines)\n  class ScanHistory\n    attr_reader :before_index, :after_index\n\n    def initialize(code_lines:, block:)\n      @code_lines = code_lines\n      @history = [block]\n      refresh_index\n    end\n\n    def commit_if_changed\n      if changed?\n        @history << CodeBlock.new(lines: @code_lines[before_index..after_index])\n      end\n\n      self\n    end\n\n    # Discards any changes that have not been committed\n    def stash_changes\n      refresh_index\n      self\n    end\n\n    # Discard changes that have not been committed and revert the last commit\n    #\n    # Cannot revert the first commit\n    def revert_last_commit\n      if @history.length > 1\n        @history.pop\n        refresh_index\n      end\n\n      self\n    end\n\n    def changed?\n      @before_index != current.lines.first.index ||\n        @after_index != current.lines.last.index\n    end\n\n    # Iterates up and down\n    #\n    # Returns line, kw_count, end_count for each iteration\n    def scan(up:, down:)\n      kw_count = 0\n      end_count = 0\n\n      up_index = before_lines.reverse_each.take_while do |line|\n        kw_count += 1 if line.is_kw?\n        end_count += 1 if line.is_end?\n        up.call(line, kw_count, end_count)\n      end.last&.index\n\n      kw_count = 0\n      end_count = 0\n\n      down_index = after_lines.each.take_while do |line|\n        kw_count += 1 if line.is_kw?\n        end_count += 1 if line.is_end?\n        down.call(line, kw_count, end_count)\n      end.last&.index\n\n      @before_index = if up_index && up_index < @before_index\n        up_index\n      else\n        @before_index\n      end\n\n      @after_index = if down_index && down_index > @after_index\n        down_index\n      else\n        @after_index\n      end\n\n      self\n    end\n\n    def next_up\n      return nil if @before_index <= 0\n\n      @code_lines[@before_index - 1]\n    end\n\n    def next_down\n      return nil if @after_index >= @code_lines.length\n\n      @code_lines[@after_index + 1]\n    end\n\n    def lines\n```"
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "low"
+  },
+  "tools": null
+ },
+ {
+  "kind": "edit",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Add type hints or precise types and doc comments to every function of this file and change nothing else. Output only the file.\n\n```ruby\n# frozen_string_literal: true\n\nrequire_relative 'generic'\n\nmodule URI\n\n  #\n  # The \"file\" URI is defined by RFC8089.\n  #\n  class File < Generic\n    # A Default port of nil for URI::File.\n    DEFAULT_PORT = nil\n\n    #\n    # An Array of the available components for URI::File.\n    #\n    COMPONENT = [\n      :scheme,\n      :host,\n      :path\n    ].freeze\n\n    #\n    # == Description\n    #\n    # Creates a new URI::File object from components, with syntax checking.\n    #\n    # The components accepted are +host+ and +path+.\n    #\n    # The components should be provided either as an Array, or as a Hash\n    # with keys formed by preceding the component names with a colon.\n    #\n    # If an Array is used, the components must be passed in the\n    # order <code>[host, path]</code>.\n    #\n    # A path from e.g. the File class should be escaped before\n    # being passed.\n    #\n    # Examples:\n    #\n    #     require 'uri'\n    #\n    #     uri1 = URI::File.build(['host.example.com', '/path/file.zip'])\n    #     uri1.to_s  # => \"file://host.example.com/path/file.zip\"\n    #\n    #     uri2 = URI::File.build({:host => 'host.example.com',\n    #       :path => '/ruby/src'})\n    #     uri2.to_s  # => \"file://host.example.com/ruby/src\"\n    #\n    #     uri3 = URI::File.build({:path => URI::escape('/path/my file.txt')})\n    #     uri3.to_s  # => \"file:///path/my%20file.txt\"\n    #\n    def self.build(args)\n      tmp = Util::make_components_hash(self, args)\n      super(tmp)\n    end\n\n    # Protected setter for the host component +v+.\n    #\n    # See also URI::Generic.host=.\n    #\n    def set_host(v)\n      v = \"\" if v.nil? || v == \"localhost\"\n      @host = v\n    end\n\n    # do nothing\n    def set_port(v)\n    end\n\n    # raise InvalidURIError\n    def check_userinfo(user)\n      raise URI::InvalidURIError, \"cannot set userinfo for file URI\"\n    end\n\n    # raise InvalidURIError\n    def check_user(user)\n      raise URI::InvalidURIError, \"cannot set user for file URI\"\n    end\n\n    # raise InvalidURIError\n    def check_password(user)\n      raise URI::InvalidURIError, \"cannot set password for file URI\"\n    end\n\n    # do nothing\n    def set_userinfo(v)\n    end\n\n    # do nothing\n    def set_user(v)\n    end\n\n    # do nothing\n    def set_password(v)\n    end\n  end\n\n  register_scheme 'FILE', File\nend\n\n```"
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": null
+ },
+ {
+  "kind": "edit",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Rewrite this whole file with better error handling and clearer variable names, keeping its behaviour. Output only the file.\n\n```python\n# Copyright (C) 2001 Python Software Foundation\n# Author: Ben Gertzfield\n# Contact: email-sig@python.org\n\n\"\"\"Quoted-printable content transfer encoding per RFCs 2045-2047.\n\nThis module handles the content transfer encoding method defined in RFC 2045\nto encode US ASCII-like 8-bit data called 'quoted-printable'.  It is used to\nsafely encode text that is in a character set similar to the 7-bit US ASCII\ncharacter set, but that includes some 8-bit characters that are normally not\nallowed in email bodies or headers.\n\nQuoted-printable is very space-inefficient for encoding binary files; use the\nemail.base64mime module for that instead.\n\nThis module provides an interface to encode and decode both headers and bodies\nwith quoted-printable encoding.\n\nRFC 2045 defines a method for including character set information in an\n'encoded-word' in a header.  This method is commonly used for 8-bit real names\nin To:/From:/Cc: etc. fields, as well as Subject: lines.\n\nThis module does not do the line wrapping or end-of-line character\nconversion necessary for proper internationalized headers; it only\ndoes dumb encoding and decoding.  To deal with the various line\nwrapping issues, use the email.header module.\n\"\"\"\n\n__all__ = [\n    'body_decode',\n    'body_encode',\n    'body_length',\n    'decode',\n    'decodestring',\n    'header_decode',\n    'header_encode',\n    'header_length',\n    'quote',\n    'unquote',\n    ]\n\nimport re\n\nfrom string import ascii_letters, digits, hexdigits\n\nCRLF = '\\r\\n'\nNL = '\\n'\nEMPTYSTRING = ''\n\n# Build a mapping of octets to the expansion of that octet.  Since we're only\n# going to have 256 of these things, this isn't terribly inefficient\n# space-wise.  Remember that headers and bodies have different sets of safe\n# characters.  Initialize both maps with the full expansion, and then override\n# the safe bytes with the more compact form.\n_QUOPRI_MAP = ['=%02X' % c for c in range(256)]\n_QUOPRI_HEADER_MAP = _QUOPRI_MAP[:]\n_QUOPRI_BODY_MAP = _QUOPRI_MAP[:]\n\n# Safe header bytes which need no encoding.\nfor c in b'-!*+/' + ascii_letters.encode('ascii') + digits.encode('ascii'):\n    _QUOPRI_HEADER_MAP[c] = chr(c)\n# Headers have one other special encoding; spaces become underscores.\n_QUOPRI_HEADER_MAP[ord(' ')] = '_'\n\n# Safe body bytes which need no encoding.\nfor c in (b' !\"#$%&\\'()*+,-./0123456789:;<>'\n          b'?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\\\]^_`'\n          b'abcdefghijklmnopqrstuvwxyz{|}~\\t'):\n    _QUOPRI_BODY_MAP[c] = chr(c)\n\n\n\n# Helpers\ndef header_check(octet):\n    \"\"\"Return True if the octet should be escaped with header quopri.\"\"\"\n    return chr(octet) != _QUOPRI_HEADER_MAP[octet]\n\n\ndef body_check(octet):\n    \"\"\"Return True if the octet should be escaped with body quopri.\"\"\"\n    return chr(octet) != _QUOPRI_BODY_MAP[octet]\n\n\ndef header_length(bytearray):\n    \"\"\"Return a header quoted-printable encoding length.\n\n    Note that this does not include any RFC 2047 chrome added by\n    `header_encode()`.\n\n    :param bytearray: An array of bytes (a.k.a. octets).\n    :return: The length in bytes of the byte array when it is encoded with\n        quoted-printable for headers.\n    \"\"\"\n    return sum(len(_QUOPRI_HEADER_MAP[octet]) for octet in bytearray)\n\n\ndef body_length(bytearray):\n    \"\"\"Return a body quoted-printable encoding length.\n\n    :param bytearray: An array of bytes (a.k.a. octets).\n    :return: The length in bytes of the byte array when it is encoded with\n        quoted-printable for bodies.\n    \"\"\"\n    return sum(len(_QUOPRI_BODY_MAP[octet]) for octet in bytearray)\n\n\ndef _max_append(L, s, maxlen, extra=''):\n    if not isinstance(s, str):\n        s = chr(s)\n    if not L:\n```"
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": null
+ },
+ {
+  "kind": "edit",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Add type hints or precise types and doc comments to every function of this file and change nothing else. Output only the file.\n\n```ruby\n# frozen_string_literal: true\n#--\n#\n# = Ruby-space definitions that completes C-space funcs for ASN.1\n#\n# = Licence\n# This program is licensed under the same licence as Ruby.\n# (See the file 'COPYING'.)\n#++\n\nmodule OpenSSL\n  module ASN1\n    class ASN1Data\n      #\n      # Carries the value of a ASN.1 type.\n      # Please confer Constructive and Primitive for the mappings between\n      # ASN.1 data types and Ruby classes.\n      #\n      attr_accessor :value\n\n      # An Integer representing the tag number of this ASN1Data. Never +nil+.\n      attr_accessor :tag\n\n      # A Symbol representing the tag class of this ASN1Data. Never +nil+.\n      # See ASN1Data for possible values.\n      attr_accessor :tag_class\n\n      #\n      # Never +nil+. A boolean value indicating whether the encoding uses\n      # indefinite length (in the case of parsing) or whether an indefinite\n      # length form shall be used (in the encoding case).\n      # In DER, every value uses definite length form. But in scenarios where\n      # large amounts of data need to be transferred it might be desirable to\n      # have some kind of streaming support available.\n      # For example, huge OCTET STRINGs are preferably sent in smaller-sized\n      # chunks, each at a time.\n      # This is possible in BER by setting the length bytes of an encoding\n      # to zero and by this indicating that the following value will be\n      # sent in chunks. Indefinite length encodings are always constructed.\n      # The end of such a stream of chunks is indicated by sending a EOC\n      # (End of Content) tag. SETs and SEQUENCEs may use an indefinite length\n      # encoding, but also primitive types such as e.g. OCTET STRINGS or\n      # BIT STRINGS may leverage this functionality (cf. ITU-T X.690).\n      #\n      attr_accessor :indefinite_length\n\n      alias infinite_length indefinite_length\n      alias infinite_length= indefinite_length=\n\n      #\n      # :call-seq:\n      #    OpenSSL::ASN1::ASN1Data.new(value, tag, tag_class) => ASN1Data\n      #\n      # _value_: Please have a look at Constructive and Primitive to see how Ruby\n      # types are mapped to ASN.1 types and vice versa.\n      #\n      # _tag_: An Integer indicating the tag number.\n      #\n      # _tag_class_: A Symbol indicating the tag class. Please cf. ASN1 for\n      # possible values.\n      #\n      # == Example\n      #   asn1_int = OpenSSL::ASN1Data.new(42, 2, :UNIVERSAL) # => Same as OpenSSL::ASN1::Integer.new(42)\n      #   tagged_int = OpenSSL::ASN1Data.new(42, 0, :CONTEXT_SPECIFIC) # implicitly 0-tagged INTEGER\n      #\n      def initialize(value, tag, tag_class)\n        raise ASN1Error, \"invalid tag class\" unless tag_class.is_a?(Symbol)\n\n        @tag = tag\n        @value = value\n        @tag_class = tag_class\n        @indefinite_length = false\n      end\n    end\n\n    module TaggedASN1Data\n      #\n      # May be used as a hint for encoding a value either implicitly or\n      # explicitly by setting it either to +:IMPLICIT+ or to +:EXPLICIT+.\n      # _tagging_ is not set when a ASN.1 structure is parsed using\n      # OpenSSL::ASN1.decode.\n      #\n      attr_accessor :tagging\n\n      # :call-seq:\n      #    OpenSSL::ASN1::Primitive.new(value [, tag, tagging, tag_class ]) => Primitive\n      #\n      # _value_: is mandatory.\n      #\n      # _tag_: optional, may be specified for tagged values. If no _tag_ is\n      # specified, the UNIVERSAL tag corresponding to the Primitive sub-class\n      # is used by default.\n      #\n      # _tagging_: may be used as an encoding hint to encode a value either\n      # explicitly or implicitly, see ASN1 for possible values.\n      #\n      # _tag_class_: if _tag_ and _tagging_ are +nil+ then this is set to\n      # +:UNIVERSAL+ by default. If either _tag_ or _tagging_ are set then\n      # +:CONTEXT_SPECIFIC+ is used as the default. For possible values please\n      # cf. ASN1.\n      #\n      # == Example\n      #   int = OpenSSL::ASN1::Integer.new(42)\n      #   zero_tagged_int = OpenSSL::ASN1::Integer.new(42, 0, :IMPLICIT)\n      #   private_explicit_zero_tagged_int = OpenSSL::ASN1::Integer.new(42, 0, :EXPLICIT, :PRIVATE)\n      #\n      def initialize(value, tag = nil, tagging = nil, tag_class = nil)\n        tag ||= ASN1.take_default_tag(self.class)\n\n        raise ASN1Error, \"must specify tag number\" unless tag\n```"
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": null
+ },
+ {
+  "kind": "edit",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Add logging of every important step to this file and keep everything else as it is. Output only the file.\n\n```bash\n#!/bin/sh\n\n##############################################################################\n# This is essentially a Perl program.  We exec the Perl interpreter specifying\n# this same file as the Perl program and use the -x option to cause the Perl\n# interpreter to skip down to the Perl code.  The reason we do this instead of\n# just making /usr/bin/perl the script interpreter (instead of /bin/sh) is\n# that the user may have multiple Perl interpreters and the one he wants to\n# use is properly located in the PATH.  The user's choice of Perl interpreter\n# may be crucial, such as when the user also has a PERL5LIB environment\n# variable and it selects modules that work with only a certain main\n# interpreter program.\n#\n# An alternative some people use is to have /usr/bin/env as the script\n# interpreter.  We don't do that because we think the existence and\n# compatibility of /bin/sh is more reliable.\n#\n# Note that we aren't concerned about efficiency because the user who needs\n# high efficiency can use directly the programs that this program invokes.\n#\n##############################################################################\n\nexec perl -w -x -S -- \"$0\" \"$@\"\n\n#!/usr/bin/perl\n##############################################################################\n#                         pnmquant \n##############################################################################\n#  By Bryan Henderson, San Jose CA; December 2001.\n#\n#  Contributed to the public domain by its author.\n##############################################################################\n\nuse strict;\nuse English;\nuse Getopt::Long;\nuse File::Spec;\n#use Fcntl \":seek\";  # not available in Perl 5.00503\nuse Fcntl;  # gets open flags\n\nmy ($TRUE, $FALSE) = (1,0);\n\nmy ($SEEK_SET, $SEEK_CUR, $SEEK_END) = (0, 1, 2);\n\n\n\nsub doVersionHack($) {\n    my ($argvR) = @_;\n\n    my $arg1 = $argvR->[0];\n\n    if (defined($arg1) && (($arg1 eq \"--version\") || ($arg1 eq \"-version\"))) {\n        my $termStatus = system('pnmcolormap', '--version');\n        exit($termStatus == 0 ? 0 : 1);\n    }\n}\n\n\n\nsub tempFile($) {\n\n    # We trust Perl's File::Temp to do a better job of creating the temp\n    # file, but it doesn't exist before Perl 5.6.1.\n\n    if (eval { require File::Temp; 1 }) {\n        return File::Temp::tempfile(\"pnmquant_XXXX\", \n                                    SUFFIX=>\".pnm\", \n                                    DIR=>File::Spec->tmpdir(),\n                                    UNLINK=>$TRUE);\n    } else {\n        my ($suffix) = @_;\n        my $fileName;\n        local *file;  # For some inexplicable reason, must be local, not my\n        my $i;\n        $i = 0;\n        do {\n            $fileName = File::Spec->tmpdir() . \"/pnmquant_\" . $i++ . $suffix;\n        } until sysopen(*file, $fileName, O_RDWR|O_CREAT|O_EXCL);\n\n        return(*file, $fileName);\n    }\n}\n\n\n\nsub parseCommandLine(@) {\n\n    local @ARGV = @_;  # GetOptions takes input from @ARGV only\n\n    my %cmdline;\n\n    my $validOptions = GetOptions(\\%cmdline,\n                                  \"center\",\n                                  \"meancolor\",\n                                  \"meanpixel\",\n                                  \"spreadbrightness\",\n                                  \"spreadluminosity\",\n                                  \"floyd|fs!\",\n                                  \"norandom\",\n                                  \"randomseed=i\",\n                                  \"quiet\",\n                                  \"plain\");\n\n    if (!$validOptions) {\n        print(STDERR \"Invalid option syntax.\\n\");\n        exit(1);\n    }\n    if (@ARGV > 2) {\n        print(STDERR \"This program takes at most 2 arguments.  You specified \",\n              scalar(@ARGV), \"\\n\");\n```"
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "low"
+  },
+  "tools": null
+ },
+ {
+  "kind": "edit",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Rewrite this whole file with better error handling and clearer variable names, keeping its behaviour. Output only the file.\n\n```python\n\"\"\"Helper to provide extensibility for pickle.\n\nThis is only useful to add pickle support for extension types defined in\nC, not for instances of user-defined classes.\n\"\"\"\n\n__all__ = [\"pickle\", \"constructor\",\n           \"add_extension\", \"remove_extension\", \"clear_extension_cache\"]\n\ndispatch_table = {}\n\ndef pickle(ob_type, pickle_function, constructor_ob=None):\n    if not callable(pickle_function):\n        raise TypeError(\"reduction functions must be callable\")\n    dispatch_table[ob_type] = pickle_function\n\n    # The constructor_ob function is a vestige of safe for unpickling.\n    # There is no reason for the caller to pass it anymore.\n    if constructor_ob is not None:\n        constructor(constructor_ob)\n\ndef constructor(object):\n    if not callable(object):\n        raise TypeError(\"constructors must be callable\")\n\n# Example: provide pickling support for complex numbers.\n\ndef pickle_complex(c):\n    return complex, (c.real, c.imag)\n\npickle(complex, pickle_complex, complex)\n\ndef pickle_union(obj):\n    import typing, operator\n    return operator.getitem, (typing.Union, obj.__args__)\n\npickle(type(int | str), pickle_union)\n\ndef pickle_super(obj):\n    return super, (obj.__thisclass__, obj.__self__)\n\npickle(super, pickle_super)\n\n# Support for pickling new-style objects\n\ndef _reconstructor(cls, base, state):\n    if base is object:\n        obj = object.__new__(cls)\n    else:\n        obj = base.__new__(cls, state)\n        if base.__init__ != object.__init__:\n            base.__init__(obj, state)\n    return obj\n\n_HEAPTYPE = 1<<9\n_new_type = type(int.__new__)\n\n# Python code for object.__reduce_ex__ for protocols 0 and 1\n\ndef _reduce_ex(self, proto):\n    assert proto < 2\n    cls = self.__class__\n    for base in cls.__mro__:\n        if hasattr(base, '__flags__') and not base.__flags__ & _HEAPTYPE:\n            break\n        new = base.__new__\n        if isinstance(new, _new_type) and new.__self__ is base:\n            break\n    else:\n        base = object # not really reachable\n    if base is object:\n        state = None\n    else:\n        if base is cls:\n            raise TypeError(f\"cannot pickle {cls.__name__!r} object\")\n        state = base(self)\n    args = (cls, base, state)\n    try:\n        getstate = self.__getstate__\n    except AttributeError:\n        if getattr(self, \"__slots__\", None):\n            raise TypeError(f\"cannot pickle {cls.__name__!r} object: \"\n                            f\"a class that defines __slots__ without \"\n                            f\"defining __getstate__ cannot be pickled \"\n                            f\"with protocol {proto}\") from None\n        try:\n            dict = self.__dict__\n        except AttributeError:\n            dict = None\n    else:\n        if (type(self).__getstate__ is object.__getstate__ and\n            getattr(self, \"__slots__\", None)):\n            raise TypeError(\"a class that defines __slots__ without \"\n                            \"defining __getstate__ cannot be pickled\")\n        dict = getstate()\n    if dict:\n        return _reconstructor, args, dict\n    else:\n        return _reconstructor, args\n\n# Helper for __reduce_ex__ protocol 2\n\ndef __newobj__(cls, *args):\n    return cls.__new__(cls, *args)\n\ndef __newobj_ex__(cls, args, kwargs):\n    \"\"\"Used by pickle protocol 4, instead of __newobj__ to allow classes with\n    keyword-only arguments to be pickled correctly.\n    \"\"\"\n    return cls.__new__(cls, *args, **kwargs)\n```"
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": null
+ },
+ {
+  "kind": "edit",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Refactor this file: split long functions, remove duplication, keep the behaviour. Output only the file.\n\n```python\nimport binascii\nimport email.charset\nimport email.message\nimport email.errors\nimport sys\nfrom email import quoprimime\n\nclass ContentManager:\n\n    def __init__(self):\n        self.get_handlers = {}\n        self.set_handlers = {}\n\n    def add_get_handler(self, key, handler):\n        self.get_handlers[key] = handler\n\n    def get_content(self, msg, *args, **kw):\n        content_type = msg.get_content_type()\n        if content_type in self.get_handlers:\n            return self.get_handlers[content_type](msg, *args, **kw)\n        maintype = msg.get_content_maintype()\n        if maintype in self.get_handlers:\n            return self.get_handlers[maintype](msg, *args, **kw)\n        if '' in self.get_handlers:\n            return self.get_handlers[''](msg, *args, **kw)\n        raise KeyError(content_type)\n\n    def add_set_handler(self, typekey, handler):\n        self.set_handlers[typekey] = handler\n\n    def set_content(self, msg, obj, *args, **kw):\n        if msg.get_content_maintype() == 'multipart':\n            # XXX: is this error a good idea or not?  We can remove it later,\n            # but we can't add it later, so do it for now.\n            raise TypeError(\"set_content not valid on multipart\")\n        handler = self._find_set_handler(msg, obj)\n        msg.clear_content()\n        handler(msg, obj, *args, **kw)\n\n    def _find_set_handler(self, msg, obj):\n        full_path_for_error = None\n        for typ in type(obj).__mro__:\n            if typ in self.set_handlers:\n                return self.set_handlers[typ]\n            qname = typ.__qualname__\n            modname = getattr(typ, '__module__', '')\n            full_path = '.'.join((modname, qname)) if modname else qname\n            if full_path_for_error is None:\n                full_path_for_error = full_path\n            if full_path in self.set_handlers:\n                return self.set_handlers[full_path]\n            if qname in self.set_handlers:\n                return self.set_handlers[qname]\n            name = typ.__name__\n            if name in self.set_handlers:\n                return self.set_handlers[name]\n        if None in self.set_handlers:\n            return self.set_handlers[None]\n        raise KeyError(full_path_for_error)\n\n\nraw_data_manager = ContentManager()\n\n\ndef get_text_content(msg, errors='replace'):\n    content = msg.get_payload(decode=True)\n    charset = msg.get_param('charset', 'ASCII')\n    return content.decode(charset, errors=errors)\nraw_data_manager.add_get_handler('text', get_text_content)\n\n\ndef get_non_text_content(msg):\n    return msg.get_payload(decode=True)\nfor maintype in 'audio image video application'.split():\n    raw_data_manager.add_get_handler(maintype, get_non_text_content)\ndel maintype\n\n\ndef get_message_content(msg):\n    return msg.get_payload(0)\nfor subtype in 'rfc822 external-body'.split():\n    raw_data_manager.add_get_handler('message/'+subtype, get_message_content)\ndel subtype\n\n\ndef get_and_fixup_unknown_message_content(msg):\n    # If we don't understand a message subtype, we are supposed to treat it as\n    # if it were application/octet-stream, per\n    # tools.ietf.org/html/rfc2046#section-5.2.4.  Feedparser doesn't do that,\n    # so do our best to fix things up.  Note that it is *not* appropriate to\n    # model message/partial content as Message objects, so they are handled\n    # here as well.  (How to reassemble them is out of scope for this comment :)\n    return bytes(msg.get_payload(0))\nraw_data_manager.add_get_handler('message',\n                                 get_and_fixup_unknown_message_content)\n\n\ndef _prepare_set(msg, maintype, subtype, headers):\n    msg['Content-Type'] = '/'.join((maintype, subtype))\n    if headers:\n        if not hasattr(headers[0], 'name'):\n            mp = msg.policy\n            headers = [mp.header_factory(*mp.header_source_parse([header]))\n                       for header in headers]\n        try:\n            for header in headers:\n                if header.defects:\n                    raise header.defects[0]\n                msg[header.name] = header\n        except email.errors.HeaderDefect as exc:\n```"
+   }
+  ],
+  "kwargs": {},
+  "tools": null
+ },
+ {
+  "kind": "edit",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Refactor this file: split long functions, remove duplication, keep the behaviour. Output only the file.\n\n```c\n/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */\n/*\n * Header File for FPGA DFL User API\n *\n * Copyright (C) 2017-2018 Intel Corporation, Inc.\n *\n * Authors:\n *   Kang Luwei <luwei.kang@intel.com>\n *   Zhang Yi <yi.z.zhang@intel.com>\n *   Wu Hao <hao.wu@intel.com>\n *   Xiao Guangrong <guangrong.xiao@linux.intel.com>\n */\n\n#ifndef _LINUX_FPGA_DFL_H\n#define _LINUX_FPGA_DFL_H\n\n#include <linux/types.h>\n#include <linux/ioctl.h>\n\n#define DFL_FPGA_API_VERSION 0\n\n/*\n * The IOCTL interface for DFL based FPGA is designed for extensibility by\n * embedding the structure length (argsz) and flags into structures passed\n * between kernel and userspace. This design referenced the VFIO IOCTL\n * interface (include/uapi/linux/vfio.h).\n */\n\n#define DFL_FPGA_MAGIC 0xB6\n\n#define DFL_FPGA_BASE 0\n#define DFL_PORT_BASE 0x40\n#define DFL_FME_BASE 0x80\n\n/* Common IOCTLs for both FME and AFU file descriptor */\n\n/**\n * DFL_FPGA_GET_API_VERSION - _IO(DFL_FPGA_MAGIC, DFL_FPGA_BASE + 0)\n *\n * Report the version of the driver API.\n * Return: Driver API Version.\n */\n\n#define DFL_FPGA_GET_API_VERSION\t_IO(DFL_FPGA_MAGIC, DFL_FPGA_BASE + 0)\n\n/**\n * DFL_FPGA_CHECK_EXTENSION - _IO(DFL_FPGA_MAGIC, DFL_FPGA_BASE + 1)\n *\n * Check whether an extension is supported.\n * Return: 0 if not supported, otherwise the extension is supported.\n */\n\n#define DFL_FPGA_CHECK_EXTENSION\t_IO(DFL_FPGA_MAGIC, DFL_FPGA_BASE + 1)\n\n/* IOCTLs for AFU file descriptor */\n\n/**\n * DFL_FPGA_PORT_RESET - _IO(DFL_FPGA_MAGIC, DFL_PORT_BASE + 0)\n *\n * Reset the FPGA Port and its AFU. No parameters are supported.\n * Userspace can do Port reset at any time, e.g. during DMA or PR. But\n * it should never cause any system level issue, only functional failure\n * (e.g. DMA or PR operation failure) and be recoverable from the failure.\n * Return: 0 on success, -errno of failure\n */\n\n#define DFL_FPGA_PORT_RESET\t\t_IO(DFL_FPGA_MAGIC, DFL_PORT_BASE + 0)\n\n/**\n * DFL_FPGA_PORT_GET_INFO - _IOR(DFL_FPGA_MAGIC, DFL_PORT_BASE + 1,\n *\t\t\t\t\t\tstruct dfl_fpga_port_info)\n *\n * Retrieve information about the fpga port.\n * Driver fills the info in provided struct dfl_fpga_port_info.\n * Return: 0 on success, -errno on failure.\n */\nstruct dfl_fpga_port_info {\n\t/* Input */\n\t__u32 argsz;\t\t/* Structure length */\n\t/* Output */\n\t__u32 flags;\t\t/* Zero for now */\n\t__u32 num_regions;\t/* The number of supported regions */\n\t__u32 num_umsgs;\t/* The number of allocated umsgs */\n};\n\n#define DFL_FPGA_PORT_GET_INFO\t\t_IO(DFL_FPGA_MAGIC, DFL_PORT_BASE + 1)\n\n/**\n * FPGA_PORT_GET_REGION_INFO - _IOWR(FPGA_MAGIC, PORT_BASE + 2,\n *\t\t\t\t\tstruct dfl_fpga_port_region_info)\n *\n * Retrieve information about a device memory region.\n * Caller provides struct dfl_fpga_port_region_info with index value set.\n * Driver returns the region info in other fields.\n * Return: 0 on success, -errno on failure.\n */\nstruct dfl_fpga_port_region_info {\n\t/* input */\n\t__u32 argsz;\t\t/* Structure length */\n\t/* Output */\n\t__u32 flags;\t\t/* Access permission */\n#define DFL_PORT_REGION_READ\t(1 << 0)\t/* Region is readable */\n#define DFL_PORT_REGION_WRITE\t(1 << 1)\t/* Region is writable */\n#define DFL_PORT_REGION_MMAP\t(1 << 2)\t/* Can be mmaped to userspace */\n\t/* Input */\n\t__u32 index;\t\t/* Region index */\n#define DFL_PORT_REGION_INDEX_AFU\t0\t/* AFU */\n#define DFL_PORT_REGION_INDEX_STP\t1\t/* Signal Tap */\n\t__u32 padding;\n\t/* Output */\n```"
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": null
+ },
+ {
+  "kind": "edit",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Refactor this file: split long functions, remove duplication, keep the behaviour. Output only the file.\n\n```c\n/* SPDX-License-Identifier: GPL-2.0 WITH Linux-syscall-note */\n/*\n * linux/mii.h: definitions for MII-compatible transceivers\n * Originally drivers/net/sunhme.h.\n *\n * Copyright (C) 1996, 1999, 2001 David S. Miller (davem@redhat.com)\n */\n\n#ifndef __LINUX_MII_H__\n#define __LINUX_MII_H__\n\n#include <linux/types.h>\n#include <linux/ethtool.h>\n\n/* Generic MII registers. */\n#define MII_BMCR\t\t0x00\t/* Basic mode control register */\n#define MII_BMSR\t\t0x01\t/* Basic mode status register  */\n#define MII_PHYSID1\t\t0x02\t/* PHYS ID 1                   */\n#define MII_PHYSID2\t\t0x03\t/* PHYS ID 2                   */\n#define MII_ADVERTISE\t\t0x04\t/* Advertisement control reg   */\n#define MII_LPA\t\t\t0x05\t/* Link partner ability reg    */\n#define MII_EXPANSION\t\t0x06\t/* Expansion register          */\n#define MII_CTRL1000\t\t0x09\t/* 1000BASE-T control          */\n#define MII_STAT1000\t\t0x0a\t/* 1000BASE-T status           */\n#define\tMII_MMD_CTRL\t\t0x0d\t/* MMD Access Control Register */\n#define\tMII_MMD_DATA\t\t0x0e\t/* MMD Access Data Register */\n#define MII_ESTATUS\t\t0x0f\t/* Extended Status             */\n#define MII_DCOUNTER\t\t0x12\t/* Disconnect counter          */\n#define MII_FCSCOUNTER\t\t0x13\t/* False carrier counter       */\n#define MII_NWAYTEST\t\t0x14\t/* N-way auto-neg test reg     */\n#define MII_RERRCOUNTER\t\t0x15\t/* Receive error counter       */\n#define MII_SREVISION\t\t0x16\t/* Silicon revision            */\n#define MII_RESV1\t\t0x17\t/* Reserved...                 */\n#define MII_LBRERROR\t\t0x18\t/* Lpback, rx, bypass error    */\n#define MII_PHYADDR\t\t0x19\t/* PHY address                 */\n#define MII_RESV2\t\t0x1a\t/* Reserved...                 */\n#define MII_TPISTATUS\t\t0x1b\t/* TPI status for 10mbps       */\n#define MII_NCONFIG\t\t0x1c\t/* Network interface config    */\n\n/* Basic mode control register. */\n#define BMCR_RESV\t\t0x003f\t/* Unused...                   */\n#define BMCR_SPEED1000\t\t0x0040\t/* MSB of Speed (1000)         */\n#define BMCR_CTST\t\t0x0080\t/* Collision test              */\n#define BMCR_FULLDPLX\t\t0x0100\t/* Full duplex                 */\n#define BMCR_ANRESTART\t\t0x0200\t/* Auto negotiation restart    */\n#define BMCR_ISOLATE\t\t0x0400\t/* Isolate data paths from MII */\n#define BMCR_PDOWN\t\t0x0800\t/* Enable low power state      */\n#define BMCR_ANENABLE\t\t0x1000\t/* Enable auto negotiation     */\n#define BMCR_SPEED100\t\t0x2000\t/* Select 100Mbps              */\n#define BMCR_LOOPBACK\t\t0x4000\t/* TXD loopback bits           */\n#define BMCR_RESET\t\t0x8000\t/* Reset to default state      */\n#define BMCR_SPEED10\t\t0x0000\t/* Select 10Mbps               */\n\n/* Basic mode status register. */\n#define BMSR_ERCAP\t\t0x0001\t/* Ext-reg capability          */\n#define BMSR_JCD\t\t0x0002\t/* Jabber detected             */\n#define BMSR_LSTATUS\t\t0x0004\t/* Link status                 */\n#define BMSR_ANEGCAPABLE\t0x0008\t/* Able to do auto-negotiation */\n#define BMSR_RFAULT\t\t0x0010\t/* Remote fault detected       */\n#define BMSR_ANEGCOMPLETE\t0x0020\t/* Auto-negotiation complete   */\n#define BMSR_RESV\t\t0x00c0\t/* Unused...                   */\n#define BMSR_ESTATEN\t\t0x0100\t/* Extended Status in R15      */\n#define BMSR_100HALF2\t\t0x0200\t/* Can do 100BASE-T2 HDX       */\n#define BMSR_100FULL2\t\t0x0400\t/* Can do 100BASE-T2 FDX       */\n#define BMSR_10HALF\t\t0x0800\t/* Can do 10mbps, half-duplex  */\n#define BMSR_10FULL\t\t0x1000\t/* Can do 10mbps, full-duplex  */\n#define BMSR_100HALF\t\t0x2000\t/* Can do 100mbps, half-duplex */\n#define BMSR_100FULL\t\t0x4000\t/* Can do 100mbps, full-duplex */\n#define BMSR_100BASE4\t\t0x8000\t/* Can do 100mbps, 4k packets  */\n\n/* Advertisement control register. */\n#define ADVERTISE_SLCT\t\t0x001f\t/* Selector bits               */\n#define ADVERTISE_CSMA\t\t0x0001\t/* Only selector supported     */\n#define ADVERTISE_10HALF\t0x0020\t/* Try for 10mbps half-duplex  */\n#define ADVERTISE_1000XFULL\t0x0020\t/* Try for 1000BASE-X full-duplex */\n#define ADVERTISE_10FULL\t0x0040\t/* Try for 10mbps full-duplex  */\n#define ADVERTISE_1000XHALF\t0x0040\t/* Try for 1000BASE-X half-duplex */\n#define ADVERTISE_100HALF\t0x0080\t/* Try for 100mbps half-duplex */\n#define ADVERTISE_1000XPAUSE\t0x0080\t/* Try for 1000BASE-X pause    */\n#define ADVERTISE_100FULL\t0x0100\t/* Try for 100mbps full-duplex */\n#define ADVERTISE_1000XPSE_ASYM\t0x0100\t/* Try for 1000BASE-X asym pause */\n#define ADVERTISE_100BASE4\t0x0200\t/* Try for 100mbps 4k packets  */\n#define ADVERTISE_PAUSE_CAP\t0x0400\t/* Try for pause               */\n#define ADVERTISE_PAUSE_ASYM\t0x0800\t/* Try for asymetric pause     */\n#define ADVERTISE_XNP\t\t0x1000  /* Extended Next Page */\n#define ADVERTISE_RESV\t\tADVERTISE_XNP /* Used to be reserved */\n#define ADVERTISE_RFAULT\t0x2000\t/* Say we can detect faults    */\n#define ADVERTISE_LPACK\t\t0x4000\t/* Ack link partners response  */\n#define ADVERTISE_NPAGE\t\t0x8000\t/* Next page bit               */\n\n#define ADVERTISE_FULL\t\t(ADVERTISE_100FULL | ADVERTISE_10FULL | \\\n\t\t\t\t  ADVERTISE_CSMA)\n#define ADVERTISE_ALL\t\t(ADVERTISE_10HALF | ADVERTISE_10FULL | \\\n\t\t\t\t  ADVERTISE_100HALF | ADVERTISE_100FULL)\n\n/* Link partner ability register. */\n#define LPA_SLCT\t\t0x001f\t/* Same as advertise selector  */\n#define LPA_10HALF\t\t0x0020\t/* Can do 10mbps half-duplex   */\n#define LPA_1000XFULL\t\t0x0020\t/* Can do 1000BASE-X full-duplex */\n#define LPA_10FULL\t\t0x0040\t/* Can do 10mbps full-duplex   */\n#define LPA_1000XHALF\t\t0x0040\t/* Can do 1000BASE-X half-duplex */\n#define LPA_100HALF\t\t0x0080\t/* Can do 100mbps half-duplex  */\n#define LPA_1000XPAUSE\t\t0x0080\t/* Can do 1000BASE-X pause     */\n#define LPA_100FULL\t\t0x0100\t/* Can do 100mbps full-duplex  */\n#define LPA_1000XPAUSE_ASYM\t0x0100\t/* Can do 1000BASE-X pause asym*/\n#define LPA_100BASE4\t\t0x0200\t/* Can do 100mbps 4k packets   */\n#define LPA_PAUSE_CAP\t\t0x0400\t/* Can pause                   */\n#define LPA_PAUSE_ASYM\t\t0x0800\t/* Can pause asymetrically     */\n#define LPA_RESV\t\t0x1000\t/* Unused...                   */\n#define LPA_RFAULT\t\t0x2000\t/* Link partner faulted        */\n```"
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "low"
+  },
+  "tools": null
+ },
+ {
+  "kind": "prose",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Explain the rules of chess to a beginner."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": null
+ },
+ {
+  "kind": "prose",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Explain big-O notation with everyday examples."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": null
+ },
+ {
+  "kind": "prose",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write a changelog entry and commit message for a fix to an off-by-one error in pagination."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": null
+ },
+ {
+  "kind": "prose",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Explain how neural networks learn, without equations."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "low"
+  },
+  "tools": null
+ },
+ {
+  "kind": "prose",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Explain how HTTPS protects a web request from start to finish."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": null
+ },
+ {
+  "kind": "prose",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Explain how a CPU cache works and why data layout matters for speed."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": null
+ },
+ {
+  "kind": "prose",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write a short essay on why the Roman Empire declined."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": null
+ },
+ {
+  "kind": "prose",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Explain compound interest with a worked example."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "low"
+  },
+  "tools": null
+ },
+ {
+  "kind": "prose",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Explain how elections with ranked-choice voting are counted."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": null
+ },
+ {
+  "kind": "prose",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write a thank-you note to a mentor."
+   }
+  ],
+  "kwargs": {},
+  "tools": null
+ },
+ {
+  "kind": "prose",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write an incident status update for customers during a database failover."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": null
+ },
+ {
+  "kind": "prose",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write a short story about a lighthouse keeper who finds a message in a bottle."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "low"
+  },
+  "tools": null
+ },
+ {
+  "kind": "data",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write an HTML page with CSS for a pricing table with three plans, responsive without frameworks."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": null
+ },
+ {
+  "kind": "data",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Return a JSON object describing a three-day conference programme: days, sessions with start and end times, speakers and rooms. Output only JSON."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": null
+ },
+ {
+  "kind": "data",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write a SQL migration that splits a full_name column into first and last name, with a rollback."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": null
+ },
+ {
+  "kind": "data",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write a CSS file for a dark theme of a documentation site, using custom properties."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "low"
+  },
+  "tools": null
+ },
+ {
+  "kind": "data",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write a Prometheus alerting rules file with five alerts for a web service."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": null
+ },
+ {
+  "kind": "data",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write a package.json and tsconfig.json for a TypeScript library built with tsup and tested with vitest."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": null
+ },
+ {
+  "kind": "data",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write an nginx configuration for a reverse proxy with TLS, gzip and a rate limit."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": null
+ },
+ {
+  "kind": "data",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Write a docker-compose.yml for a web app with Postgres, Redis and a worker, with health checks and volumes."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "low"
+  },
+  "tools": null
+ },
+ {
+  "kind": "other",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Explica en español, en unas 300 palabras, cómo funciona una vacuna."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": null
+ },
+ {
+  "kind": "other",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Erkläre auf Deutsch in etwa 300 Wörtern, wie ein Verbrennungsmotor funktioniert."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": null
+ },
+ {
+  "kind": "other",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Explique en français, en 300 mots environ, pourquoi le ciel est bleu."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": null
+ },
+ {
+  "kind": "other",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Объясни по-русски, примерно в 300 словах, как работает интернет."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": null
+ },
+ {
+  "kind": "other",
+  "messages": [
+   {
+    "role": "user",
+    "content": "请用中文写一篇约三百字的短文，介绍光合作用。"
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": null
+ },
+ {
+  "kind": "other",
+  "messages": [
+   {
+    "role": "user",
+    "content": "הסבר בעברית, בכ-300 מילים, מהו מחזור המים בטבע."
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": null
+ },
+ {
+  "kind": "other",
+  "messages": [
+   {
+    "role": "user",
+    "content": "日本語で、約300字で地震が起こる仕組みを説明してください。"
+   }
+  ],
+  "kwargs": {
+   "reasoning_effort": "none"
+  },
+  "tools": null
+ }
+]

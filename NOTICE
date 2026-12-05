@@ -1,0 +1,5 @@
+Qwen4-35B-A3B on a Radeon AI PRO R9700 through radiance
+This repository contains six source patches for radiance (Apache License 2.0,
+codeberg.org/StillDeadcode/radiance), a build script, a launcher, measurement tools and results.
+It contains no radiance source beyond the patched lines and their context, no model weights and no
+AMD software; build.sh downloads radiance from its publisher.

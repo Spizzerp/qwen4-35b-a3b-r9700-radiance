@@ -1,0 +1,336 @@
+== q7-ctl-a
+q4hc-q7-ctl-a: 91 answers, 52376 tokens, 154.5 s wall
+  code  n=40  median  381.3 tok/s  pooled  379.7 tok/s  median ttft    26 ms
+  data  n= 8  median  363.4 tok/s  pooled  370.1 tok/s  median ttft    24 ms
+  edit  n=12  median  537.9 tok/s  pooled  502.6 tok/s  median ttft   102 ms
+  prose n=12  median  253.9 tok/s  pooled  258.7 tok/s  median ttft    22 ms
+  tool  n=12  median  344.6 tok/s  pooled  349.3 tok/s  median ttft    51 ms
+  all   n=91  median  364.7 tok/s  pooled  347.3 tok/s  median ttft    25 ms
+== q7-fixed
+q4hc-q7-fixed: 91 answers, 52323 tokens, 160.3 s wall
+  code  n=40  median  377.0 tok/s  pooled  372.2 tok/s  median ttft    26 ms
+  data  n= 8  median  365.7 tok/s  pooled  380.2 tok/s  median ttft    25 ms
+  edit  n=12  median  522.2 tok/s  pooled  497.6 tok/s  median ttft   103 ms
+  prose n=12  median  241.3 tok/s  pooled  235.7 tok/s  median ttft    23 ms
+  tool  n=12  median  344.5 tok/s  pooled  344.4 tok/s  median ttft    52 ms
+  all   n=91  median  363.0 tok/s  pooled  334.2 tok/s  median ttft    26 ms
+== q7-minacc
+q4hc-q7-minacc: 91 answers, 52067 tokens, 190.0 s wall
+  code  n=40  median  336.8 tok/s  pooled  290.3 tok/s  median ttft    26 ms
+  data  n= 8  median  342.4 tok/s  pooled  348.6 tok/s  median ttft    25 ms
+  edit  n=12  median  517.8 tok/s  pooled  493.0 tok/s  median ttft   103 ms
+  prose n=12  median  164.0 tok/s  pooled  193.2 tok/s  median ttft    23 ms
+  tool  n=12  median  336.5 tok/s  pooled  284.2 tok/s  median ttft    52 ms
+  all   n=91  median  335.9 tok/s  pooled  279.6 tok/s  median ttft    26 ms
+== q7-depth0
+q4hc-q7-depth0: 91 answers, 52341 tokens, 157.8 s wall
+  code  n=40  median  370.9 tok/s  pooled  366.5 tok/s  median ttft    26 ms
+  data  n= 8  median  362.1 tok/s  pooled  376.6 tok/s  median ttft    24 ms
+  edit  n=12  median  529.3 tok/s  pooled  492.9 tok/s  median ttft   104 ms
+  prose n=12  median  247.0 tok/s  pooled  252.7 tok/s  median ttft    22 ms
+  tool  n=12  median  352.8 tok/s  pooled  345.8 tok/s  median ttft    52 ms
+  all   n=91  median  362.6 tok/s  pooled  339.7 tok/s  median ttft    26 ms
+== q7-ctl-b
+q4hc-q7-ctl-b: 91 answers, 52169 tokens, 155.8 s wall
+  code  n=40  median  370.4 tok/s  pooled  368.9 tok/s  median ttft    26 ms
+  data  n= 8  median  364.2 tok/s  pooled  374.9 tok/s  median ttft    24 ms
+  edit  n=12  median  517.3 tok/s  pooled  491.5 tok/s  median ttft   103 ms
+  prose n=12  median  246.1 tok/s  pooled  257.1 tok/s  median ttft    23 ms
+  tool  n=12  median  351.0 tok/s  pooled  351.4 tok/s  median ttft    52 ms
+  all   n=91  median  362.6 tok/s  pooled  343.3 tok/s  median ttft    26 ms
+== q7s-ctl-a
+q4hc-q7s-ctl-a: 91 answers, 51546 tokens, 162.4 s wall
+  code  n=40  median  344.6 tok/s  pooled  347.9 tok/s  median ttft    26 ms
+  data  n= 8  median  337.5 tok/s  pooled  353.9 tok/s  median ttft    24 ms
+  edit  n=12  median  488.9 tok/s  pooled  473.5 tok/s  median ttft   104 ms
+  prose n=12  median  228.3 tok/s  pooled  241.1 tok/s  median ttft    23 ms
+  tool  n=12  median  336.6 tok/s  pooled  327.0 tok/s  median ttft    52 ms
+  all   n=91  median  337.7 tok/s  pooled  325.0 tok/s  median ttft    26 ms
+== q7s-fixed
+q4hc-q7s-fixed: 91 answers, 52264 tokens, 170.8 s wall
+  code  n=40  median  340.6 tok/s  pooled  339.9 tok/s  median ttft    26 ms
+  data  n= 8  median  342.4 tok/s  pooled  357.9 tok/s  median ttft    25 ms
+  edit  n=12  median  488.5 tok/s  pooled  468.0 tok/s  median ttft   104 ms
+  prose n=12  median  236.0 tok/s  pooled  230.6 tok/s  median ttft    23 ms
+  tool  n=12  median  310.2 tok/s  pooled  316.3 tok/s  median ttft    52 ms
+  all   n=91  median  327.8 tok/s  pooled  312.9 tok/s  median ttft    26 ms
+== q7s-ctl-b
+q4hc-q7s-ctl-b: 91 answers, 52442 tokens, 167.3 s wall
+  code  n=40  median  336.9 tok/s  pooled  342.6 tok/s  median ttft    26 ms
+  data  n= 8  median  344.0 tok/s  pooled  352.9 tok/s  median ttft    25 ms
+  edit  n=12  median  481.1 tok/s  pooled  462.3 tok/s  median ttft   104 ms
+  prose n=12  median  224.7 tok/s  pooled  237.9 tok/s  median ttft    23 ms
+  tool  n=12  median  334.1 tok/s  pooled  333.7 tok/s  median ttft    52 ms
+  all   n=91  median  330.8 tok/s  pooled  320.7 tok/s  median ttft    26 ms
+== q8-ctl-a
+q4hc-q8-ctl-a: 91 answers, 52071 tokens, 154.8 s wall
+  code  n=40  median  376.8 tok/s  pooled  373.8 tok/s  median ttft    25 ms
+  data  n= 8  median  362.7 tok/s  pooled  374.5 tok/s  median ttft    24 ms
+  edit  n=12  median  519.7 tok/s  pooled  495.5 tok/s  median ttft   103 ms
+  prose n=12  median  250.5 tok/s  pooled  255.3 tok/s  median ttft    23 ms
+  tool  n=12  median  347.4 tok/s  pooled  348.9 tok/s  median ttft    52 ms
+  all   n=91  median  364.0 tok/s  pooled  344.8 tok/s  median ttft    26 ms
+== q8-hybrid
+q4hc-q8-hybrid: 91 answers, 52139 tokens, 154.9 s wall
+  code  n=40  median  377.2 tok/s  pooled  369.3 tok/s  median ttft    26 ms
+  data  n= 8  median  361.8 tok/s  pooled  367.2 tok/s  median ttft    24 ms
+  edit  n=12  median  553.8 tok/s  pooled  526.5 tok/s  median ttft   103 ms
+  prose n=12  median  251.6 tok/s  pooled  255.7 tok/s  median ttft    22 ms
+  tool  n=12  median  349.1 tok/s  pooled  348.7 tok/s  median ttft    52 ms
+  all   n=91  median  357.0 tok/s  pooled  345.1 tok/s  median ttft    26 ms
+== q8-hybrid-m4
+q4hc-q8-hybrid-m4: 91 answers, 52151 tokens, 158.8 s wall
+  code  n=40  median  362.9 tok/s  pooled  362.5 tok/s  median ttft    26 ms
+  data  n= 8  median  349.0 tok/s  pooled  357.8 tok/s  median ttft    24 ms
+  edit  n=12  median  476.8 tok/s  pooled  473.9 tok/s  median ttft   104 ms
+  prose n=12  median  249.2 tok/s  pooled  251.9 tok/s  median ttft    23 ms
+  tool  n=12  median  357.7 tok/s  pooled  351.7 tok/s  median ttft    52 ms
+  all   n=91  median  355.8 tok/s  pooled  336.4 tok/s  median ttft    26 ms
+== q8-ckptwin
+q4hc-q8-ckptwin: 91 answers, 52244 tokens, 155.6 s wall
+  code  n=40  median  375.9 tok/s  pooled  370.8 tok/s  median ttft    26 ms
+  data  n= 8  median  361.1 tok/s  pooled  379.8 tok/s  median ttft    24 ms
+  edit  n=12  median  517.1 tok/s  pooled  492.5 tok/s  median ttft   104 ms
+  prose n=12  median  252.3 tok/s  pooled  256.2 tok/s  median ttft    22 ms
+  tool  n=12  median  351.0 tok/s  pooled  348.2 tok/s  median ttft    52 ms
+  all   n=91  median  360.1 tok/s  pooled  344.2 tok/s  median ttft    26 ms
+== q8-ctl-b
+q4hc-q8-ctl-b: 91 answers, 52071 tokens, 155.2 s wall
+  code  n=40  median  370.9 tok/s  pooled  371.7 tok/s  median ttft    26 ms
+  data  n= 8  median  361.1 tok/s  pooled  377.7 tok/s  median ttft    24 ms
+  edit  n=12  median  517.2 tok/s  pooled  493.6 tok/s  median ttft   104 ms
+  prose n=12  median  241.2 tok/s  pooled  253.0 tok/s  median ttft    23 ms
+  tool  n=12  median  348.9 tok/s  pooled  350.1 tok/s  median ttft    52 ms
+  all   n=91  median  359.8 tok/s  pooled  344.0 tok/s  median ttft    26 ms
+== q9-ctl-a
+q4hc-q9-ctl-a: 91 answers, 52213 tokens, 154.8 s wall
+  code  n=40  median  377.9 tok/s  pooled  374.1 tok/s  median ttft    26 ms
+  data  n= 8  median  361.3 tok/s  pooled  375.3 tok/s  median ttft    25 ms
+  edit  n=12  median  535.0 tok/s  pooled  500.3 tok/s  median ttft   103 ms
+  prose n=12  median  250.9 tok/s  pooled  255.0 tok/s  median ttft    23 ms
+  tool  n=12  median  348.1 tok/s  pooled  355.0 tok/s  median ttft    52 ms
+  all   n=91  median  362.5 tok/s  pooled  345.8 tok/s  median ttft    26 ms
+== q9-cand
+q4hc-q9-cand: 91 answers, 51673 tokens, 152.6 s wall
+  code  n=40  median  375.0 tok/s  pooled  372.1 tok/s  median ttft    26 ms
+  data  n= 8  median  373.8 tok/s  pooled  380.1 tok/s  median ttft    25 ms
+  edit  n=12  median  551.8 tok/s  pooled  525.9 tok/s  median ttft   104 ms
+  prose n=12  median  244.4 tok/s  pooled  255.6 tok/s  median ttft    23 ms
+  tool  n=12  median  345.9 tok/s  pooled  354.0 tok/s  median ttft    52 ms
+  all   n=91  median  365.8 tok/s  pooled  347.3 tok/s  median ttft    26 ms
+== q9-hybrid-m12
+q4hc-q9-hybrid-m12: 91 answers, 52269 tokens, 155.4 s wall
+  code  n=40  median  375.4 tok/s  pooled  368.7 tok/s  median ttft    26 ms
+  data  n= 8  median  366.5 tok/s  pooled  381.2 tok/s  median ttft    24 ms
+  edit  n=12  median  547.0 tok/s  pooled  528.1 tok/s  median ttft   104 ms
+  prose n=12  median  248.2 tok/s  pooled  252.7 tok/s  median ttft    23 ms
+  tool  n=12  median  345.0 tok/s  pooled  350.9 tok/s  median ttft    52 ms
+  all   n=91  median  362.0 tok/s  pooled  344.7 tok/s  median ttft    26 ms
+== q9-spec15
+q4hc-q9-spec15: 91 answers, 51932 tokens, 158.8 s wall
+  code  n=40  median  366.5 tok/s  pooled  358.5 tok/s  median ttft    26 ms
+  data  n= 8  median  383.9 tok/s  pooled  381.0 tok/s  median ttft    25 ms
+  edit  n=12  median  512.1 tok/s  pooled  481.7 tok/s  median ttft   103 ms
+  prose n=12  median  247.9 tok/s  pooled  249.5 tok/s  median ttft    23 ms
+  tool  n=12  median  343.2 tok/s  pooled  342.8 tok/s  median ttft    53 ms
+  all   n=91  median  352.9 tok/s  pooled  335.1 tok/s  median ttft    26 ms
+== q9-spec15-hybrid
+q4hc-q9-spec15-hybrid: 91 answers, 51865 tokens, 157.9 s wall
+  code  n=40  median  364.0 tok/s  pooled  359.0 tok/s  median ttft    26 ms
+  data  n= 8  median  347.0 tok/s  pooled  351.8 tok/s  median ttft    25 ms
+  edit  n=12  median  566.6 tok/s  pooled  566.4 tok/s  median ttft   104 ms
+  prose n=12  median  248.5 tok/s  pooled  248.3 tok/s  median ttft    23 ms
+  tool  n=12  median  335.8 tok/s  pooled  336.7 tok/s  median ttft    52 ms
+  all   n=91  median  348.7 tok/s  pooled  336.7 tok/s  median ttft    26 ms
+== q9-ctl-b
+q4hc-q9-ctl-b: 91 answers, 52001 tokens, 154.4 s wall
+  code  n=40  median  377.4 tok/s  pooled  372.2 tok/s  median ttft    26 ms
+  data  n= 8  median  366.8 tok/s  pooled  378.1 tok/s  median ttft    24 ms
+  edit  n=12  median  534.4 tok/s  pooled  498.9 tok/s  median ttft   104 ms
+  prose n=12  median  264.3 tok/s  pooled  256.1 tok/s  median ttft    23 ms
+  tool  n=12  median  350.2 tok/s  pooled  354.3 tok/s  median ttft    52 ms
+  all   n=91  median  360.7 tok/s  pooled  345.4 tok/s  median ttft    26 ms
+== q10-old-a
+q4hc-q10-old-a: 91 answers, 51836 tokens, 152.9 s wall
+  code  n=40  median  379.7 tok/s  pooled  375.6 tok/s  median ttft    26 ms
+  data  n= 8  median  361.7 tok/s  pooled  378.7 tok/s  median ttft    24 ms
+  edit  n=12  median  535.3 tok/s  pooled  501.0 tok/s  median ttft   104 ms
+  prose n=12  median  245.1 tok/s  pooled  256.1 tok/s  median ttft    23 ms
+  tool  n=12  median  352.7 tok/s  pooled  359.4 tok/s  median ttft    52 ms
+  all   n=91  median  363.0 tok/s  pooled  347.7 tok/s  median ttft    26 ms
+== q10-new
+q4hc-q10-new: 91 answers, 51990 tokens, 155.6 s wall
+  code  n=40  median  370.6 tok/s  pooled  368.6 tok/s  median ttft    26 ms
+  data  n= 8  median  364.9 tok/s  pooled  375.0 tok/s  median ttft    25 ms
+  edit  n=12  median  534.1 tok/s  pooled  500.6 tok/s  median ttft   104 ms
+  prose n=12  median  244.3 tok/s  pooled  252.4 tok/s  median ttft    23 ms
+  tool  n=12  median  349.8 tok/s  pooled  350.7 tok/s  median ttft    52 ms
+  all   n=91  median  360.0 tok/s  pooled  342.4 tok/s  median ttft    26 ms
+== q10-new-cand
+q4hc-q10-new-cand: 91 answers, 52196 tokens, 156.4 s wall
+  code  n=40  median  367.5 tok/s  pooled  366.0 tok/s  median ttft    26 ms
+  data  n= 8  median  373.5 tok/s  pooled  376.2 tok/s  median ttft    24 ms
+  edit  n=12  median  551.9 tok/s  pooled  526.3 tok/s  median ttft   103 ms
+  prose n=12  median  248.0 tok/s  pooled  251.5 tok/s  median ttft    23 ms
+  tool  n=12  median  348.6 tok/s  pooled  350.2 tok/s  median ttft    52 ms
+  all   n=91  median  356.8 tok/s  pooled  342.0 tok/s  median ttft    26 ms
+== q10-new-spec15-hybrid
+q4hc-q10-new-spec15-hybrid: 91 answers, 51904 tokens, 157.5 s wall
+  code  n=40  median  364.3 tok/s  pooled  354.7 tok/s  median ttft    26 ms
+  data  n= 8  median  351.1 tok/s  pooled  367.2 tok/s  median ttft    25 ms
+  edit  n=12  median  642.0 tok/s  pooled  616.6 tok/s  median ttft   103 ms
+  prose n=12  median  240.3 tok/s  pooled  248.7 tok/s  median ttft    23 ms
+  tool  n=12  median  327.4 tok/s  pooled  330.7 tok/s  median ttft    53 ms
+  all   n=91  median  345.7 tok/s  pooled  337.9 tok/s  median ttft    26 ms
+== q10-old-b
+q4hc-q10-old-b: 91 answers, 52054 tokens, 155.0 s wall
+  code  n=40  median  373.8 tok/s  pooled  372.6 tok/s  median ttft    26 ms
+  data  n= 8  median  365.1 tok/s  pooled  373.3 tok/s  median ttft    24 ms
+  edit  n=12  median  517.3 tok/s  pooled  492.6 tok/s  median ttft   104 ms
+  prose n=12  median  250.5 tok/s  pooled  256.0 tok/s  median ttft    23 ms
+  tool  n=12  median  347.8 tok/s  pooled  350.3 tok/s  median ttft    52 ms
+  all   n=91  median  360.0 tok/s  pooled  344.3 tok/s  median ttft    26 ms
+== q11-old-a
+q4hc-q11-old-a: 91 answers, 52387 tokens, 154.5 s wall
+  code  n=40  median  382.0 tok/s  pooled  377.1 tok/s  median ttft    26 ms
+  data  n= 8  median  365.1 tok/s  pooled  373.3 tok/s  median ttft    24 ms
+  edit  n=12  median  521.0 tok/s  pooled  496.1 tok/s  median ttft   102 ms
+  prose n=12  median  253.7 tok/s  pooled  258.6 tok/s  median ttft    22 ms
+  tool  n=12  median  356.5 tok/s  pooled  359.4 tok/s  median ttft    51 ms
+  all   n=91  median  370.0 tok/s  pooled  347.5 tok/s  median ttft    25 ms
+== q11-s
+q4hc-q11-s: 91 answers, 52028 tokens, 154.9 s wall
+  code  n=40  median  377.8 tok/s  pooled  372.6 tok/s  median ttft    26 ms
+  data  n= 8  median  362.4 tok/s  pooled  378.5 tok/s  median ttft    24 ms
+  edit  n=12  median  518.3 tok/s  pooled  493.6 tok/s  median ttft   104 ms
+  prose n=12  median  254.2 tok/s  pooled  259.6 tok/s  median ttft    23 ms
+  tool  n=12  median  344.1 tok/s  pooled  349.1 tok/s  median ttft    52 ms
+  all   n=91  median  362.8 tok/s  pooled  344.2 tok/s  median ttft    26 ms
+== q11-w-plain
+q4hc-q11-w-plain: 91 answers, 52297 tokens, 154.9 s wall
+  code  n=40  median  377.0 tok/s  pooled  374.9 tok/s  median ttft    26 ms
+  data  n= 8  median  367.4 tok/s  pooled  381.0 tok/s  median ttft    24 ms
+  edit  n=12  median  533.9 tok/s  pooled  500.1 tok/s  median ttft   104 ms
+  prose n=12  median  250.3 tok/s  pooled  254.2 tok/s  median ttft    23 ms
+  tool  n=12  median  349.7 tok/s  pooled  355.6 tok/s  median ttft    52 ms
+  all   n=91  median  366.6 tok/s  pooled  346.1 tok/s  median ttft    26 ms
+== q11-w-wide-nohybrid
+q4hc-q11-w-wide-nohybrid: 91 answers, 51987 tokens, 156.5 s wall
+  code  n=40  median  373.1 tok/s  pooled  366.8 tok/s  median ttft    26 ms
+  data  n= 8  median  362.6 tok/s  pooled  378.3 tok/s  median ttft    25 ms
+  edit  n=12  median  515.9 tok/s  pooled  491.2 tok/s  median ttft   104 ms
+  prose n=12  median  251.0 tok/s  pooled  253.4 tok/s  median ttft    23 ms
+  tool  n=12  median  345.7 tok/s  pooled  348.0 tok/s  median ttft    52 ms
+  all   n=91  median  356.7 tok/s  pooled  340.3 tok/s  median ttft    26 ms
+== q11-w-wide
+q4hc-q11-w-wide: 91 answers, 52221 tokens, 155.4 s wall
+  code  n=40  median  372.7 tok/s  pooled  366.8 tok/s  median ttft    26 ms
+  data  n= 8  median  362.1 tok/s  pooled  367.7 tok/s  median ttft    25 ms
+  edit  n=12  median  662.6 tok/s  pooled  627.1 tok/s  median ttft   103 ms
+  prose n=12  median  248.9 tok/s  pooled  247.7 tok/s  median ttft    23 ms
+  tool  n=12  median  343.2 tok/s  pooled  348.8 tok/s  median ttft    53 ms
+  all   n=91  median  359.5 tok/s  pooled  344.3 tok/s  median ttft    26 ms
+== q11-old-b
+q4hc-q11-old-b: 91 answers, 51939 tokens, 153.9 s wall
+  code  n=40  median  378.0 tok/s  pooled  373.3 tok/s  median ttft    26 ms
+  data  n= 8  median  364.4 tok/s  pooled  381.8 tok/s  median ttft    25 ms
+  edit  n=12  median  534.9 tok/s  pooled  499.4 tok/s  median ttft   104 ms
+  prose n=12  median  253.1 tok/s  pooled  254.1 tok/s  median ttft    22 ms
+  tool  n=12  median  342.5 tok/s  pooled  350.7 tok/s  median ttft    52 ms
+  all   n=91  median  362.6 tok/s  pooled  346.0 tok/s  median ttft    26 ms
+== q12-old-a
+q4hc-q12-old-a: 91 answers, 52258 tokens, 155.8 s wall
+  code  n=40  median  375.0 tok/s  pooled  370.0 tok/s  median ttft    26 ms
+  data  n= 8  median  364.1 tok/s  pooled  378.8 tok/s  median ttft    24 ms
+  edit  n=12  median  519.0 tok/s  pooled  494.5 tok/s  median ttft   104 ms
+  prose n=12  median  257.2 tok/s  pooled  254.2 tok/s  median ttft    22 ms
+  tool  n=12  median  348.2 tok/s  pooled  349.6 tok/s  median ttft    52 ms
+  all   n=91  median  365.6 tok/s  pooled  343.8 tok/s  median ttft    26 ms
+== q12-x-plain
+q4hc-q12-x-plain: 91 answers, 51886 tokens, 154.4 s wall
+  code  n=40  median  376.5 tok/s  pooled  371.7 tok/s  median ttft    26 ms
+  data  n= 8  median  361.0 tok/s  pooled  378.0 tok/s  median ttft    25 ms
+  edit  n=12  median  517.7 tok/s  pooled  496.0 tok/s  median ttft   104 ms
+  prose n=12  median  250.5 tok/s  pooled  254.9 tok/s  median ttft    23 ms
+  tool  n=12  median  348.4 tok/s  pooled  349.8 tok/s  median ttft    52 ms
+  all   n=91  median  362.4 tok/s  pooled  344.6 tok/s  median ttft    26 ms
+== q12-x-wide-nohybrid
+q4hc-q12-x-wide-nohybrid: 91 answers, 52085 tokens, 155.7 s wall
+  code  n=40  median  373.7 tok/s  pooled  368.9 tok/s  median ttft    26 ms
+  data  n= 8  median  360.8 tok/s  pooled  370.2 tok/s  median ttft    24 ms
+  edit  n=12  median  516.7 tok/s  pooled  494.0 tok/s  median ttft   103 ms
+  prose n=12  median  253.5 tok/s  pooled  255.8 tok/s  median ttft    23 ms
+  tool  n=12  median  343.0 tok/s  pooled  348.7 tok/s  median ttft    52 ms
+  all   n=91  median  355.2 tok/s  pooled  342.8 tok/s  median ttft    26 ms
+== q12-x-wide
+q4hc-q12-x-wide: 91 answers, 52300 tokens, 153.3 s wall
+  code  n=40  median  371.5 tok/s  pooled  368.1 tok/s  median ttft    26 ms
+  data  n= 8  median  359.5 tok/s  pooled  369.8 tok/s  median ttft    25 ms
+  edit  n=12  median  666.9 tok/s  pooled  628.5 tok/s  median ttft   103 ms
+  prose n=12  median  262.3 tok/s  pooled  257.4 tok/s  median ttft    23 ms
+  tool  n=12  median  349.1 tok/s  pooled  352.8 tok/s  median ttft    52 ms
+  all   n=91  median  356.0 tok/s  pooled  349.8 tok/s  median ttft    26 ms
+== q12-old-b
+q4hc-q12-old-b: 91 answers, 52141 tokens, 154.0 s wall
+  code  n=40  median  378.1 tok/s  pooled  376.9 tok/s  median ttft    26 ms
+  data  n= 8  median  364.2 tok/s  pooled  381.7 tok/s  median ttft    24 ms
+  edit  n=12  median  517.8 tok/s  pooled  493.9 tok/s  median ttft   104 ms
+  prose n=12  median  252.5 tok/s  pooled  252.9 tok/s  median ttft    23 ms
+  tool  n=12  median  349.8 tok/s  pooled  352.7 tok/s  median ttft    52 ms
+  all   n=91  median  362.8 tok/s  pooled  347.1 tok/s  median ttft    26 ms
+== q15-old-a
+q4hc-q15-old-a: 91 answers, 52241 tokens, 155.0 s wall
+  code  n=40  median  380.9 tok/s  pooled  374.5 tok/s  median ttft    26 ms
+  data  n= 8  median  363.0 tok/s  pooled  379.1 tok/s  median ttft    24 ms
+  edit  n=12  median  520.3 tok/s  pooled  494.9 tok/s  median ttft   103 ms
+  prose n=12  median  251.7 tok/s  pooled  257.3 tok/s  median ttft    23 ms
+  tool  n=12  median  348.1 tok/s  pooled  351.9 tok/s  median ttft    52 ms
+  all   n=91  median  364.3 tok/s  pooled  345.4 tok/s  median ttft    26 ms
+== q15-y-ckpt
+q4hc-q15-y-ckpt: 91 answers, 51822 tokens, 153.3 s wall
+  code  n=40  median  378.2 tok/s  pooled  374.2 tok/s  median ttft    26 ms
+  data  n= 8  median  361.9 tok/s  pooled  380.1 tok/s  median ttft    24 ms
+  edit  n=12  median  518.9 tok/s  pooled  493.9 tok/s  median ttft   103 ms
+  prose n=12  median  253.2 tok/s  pooled  258.6 tok/s  median ttft    23 ms
+  tool  n=12  median  347.7 tok/s  pooled  352.6 tok/s  median ttft    52 ms
+  all   n=91  median  363.1 tok/s  pooled  346.6 tok/s  median ttft    26 ms
+== q15-y-wide-a0
+q4hc-q15-y-wide-a0: 91 answers, 52071 tokens, 152.9 s wall
+  code  n=40  median  377.3 tok/s  pooled  366.7 tok/s  median ttft    26 ms
+  data  n= 8  median  363.2 tok/s  pooled  373.2 tok/s  median ttft    24 ms
+  edit  n=12  median  669.9 tok/s  pooled  632.7 tok/s  median ttft   103 ms
+  prose n=12  median  254.8 tok/s  pooled  257.2 tok/s  median ttft    23 ms
+  tool  n=12  median  344.8 tok/s  pooled  348.5 tok/s  median ttft    52 ms
+  all   n=91  median  361.2 tok/s  pooled  349.2 tok/s  median ttft    26 ms
+== q15-y-wide-a1
+q4hc-q15-y-wide-a1: 91 answers, 51966 tokens, 151.1 s wall
+  code  n=40  median  376.7 tok/s  pooled  373.0 tok/s  median ttft    26 ms
+  data  n= 8  median  359.4 tok/s  pooled  370.9 tok/s  median ttft    25 ms
+  edit  n=12  median  664.3 tok/s  pooled  614.7 tok/s  median ttft   103 ms
+  prose n=12  median  260.7 tok/s  pooled  256.8 tok/s  median ttft    23 ms
+  tool  n=12  median  362.4 tok/s  pooled  359.0 tok/s  median ttft    52 ms
+  all   n=91  median  364.3 tok/s  pooled  352.8 tok/s  median ttft    26 ms
+== q15-y-wide-a2
+q4hc-q15-y-wide-a2: 91 answers, 51795 tokens, 152.2 s wall
+  code  n=40  median  368.8 tok/s  pooled  368.9 tok/s  median ttft    26 ms
+  data  n= 8  median  377.1 tok/s  pooled  374.8 tok/s  median ttft    25 ms
+  edit  n=12  median  643.8 tok/s  pooled  623.6 tok/s  median ttft   103 ms
+  prose n=12  median  247.6 tok/s  pooled  249.9 tok/s  median ttft    23 ms
+  tool  n=12  median  345.9 tok/s  pooled  353.7 tok/s  median ttft    52 ms
+  all   n=91  median  364.4 tok/s  pooled  348.9 tok/s  median ttft    26 ms
+== q15-y-wide-a3
+q4hc-q15-y-wide-a3: 91 answers, 52167 tokens, 153.2 s wall
+  code  n=40  median  376.7 tok/s  pooled  371.9 tok/s  median ttft    26 ms
+  data  n= 8  median  362.5 tok/s  pooled  375.5 tok/s  median ttft    25 ms
+  edit  n=12  median  655.0 tok/s  pooled  610.9 tok/s  median ttft   103 ms
+  prose n=12  median  249.1 tok/s  pooled  255.4 tok/s  median ttft    23 ms
+  tool  n=12  median  344.1 tok/s  pooled  347.6 tok/s  median ttft    52 ms
+  all   n=91  median  364.3 tok/s  pooled  349.1 tok/s  median ttft    26 ms
+== q15-old-b
+q4hc-q15-old-b: 91 answers, 52243 tokens, 155.3 s wall
+  code  n=40  median  377.2 tok/s  pooled  373.4 tok/s  median ttft    26 ms
+  data  n= 8  median  369.0 tok/s  pooled  376.4 tok/s  median ttft    25 ms
+  edit  n=12  median  517.2 tok/s  pooled  490.9 tok/s  median ttft   103 ms
+  prose n=12  median  250.5 tok/s  pooled  256.7 tok/s  median ttft    23 ms
+  tool  n=12  median  346.4 tok/s  pooled  351.3 tok/s  median ttft    52 ms
+  all   n=91  median  362.6 tok/s  pooled  344.7 tok/s  median ttft    26 ms
